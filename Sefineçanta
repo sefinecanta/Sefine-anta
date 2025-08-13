@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sefine Çanta</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fdfdfd;
+        }
+        header {
+            background: linear-gradient(90deg, #a0e7e5, #ffb3c1, #b9fbc0);
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            color: #333;
+        }
+        header p {
+            font-size: 1.2em;
+            color: #555;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin-top: 20px;
+            background-color: #333;
+            color: #fff;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #555;
+        }
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        .product-card {
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            width: 250px;
+            transition: transform 0.3s;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-card img {
+            width: 100%;
+        }
+        .product-card h3 {
+            margin: 15px 0 5px;
+            color: #333;
+        }
+        .product-card p {
+            color: #777;
+            padding: 0 15px 15px;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        footer a {
+            color: #fff;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sefine Çanta</h1>
+        <p>Modern, sade ve şık çantalarla tarzınızı tamamlayın</p>
+        <a href="#products" class="btn">Alışverişe Başla</a>
+    </header>
+
+    <section id="products">
+        <h2>Koleksiyonlarımız</h2>
+        <div class="products">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250x250.png?text=Çanta+1" alt="Çanta 1">
+                <h3>El Çantası</h3>
+                <p>Modern tasarım, şık ve kullanışlı.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250x250.png?text=Çanta+2" alt="Çanta 2">
+                <h3>Sırt Çantası</h3>
+                <p>Günlük kullanım için ideal ve rahat.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250x250.png?text=Çanta+3" alt="Çanta 3">
+                <h3>Omuz Çantası</h3>
+                <p>Minimal tasarım, her kombinle uyumlu.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>Hakkımızda</h2>
+        <p>Markamız, modern ve şık çantaları uygun fiyatlarla sunmayı amaçlar. Her tasarımımız özenle seçilir ve kalite standartlarına uygundur.</p>
+    </section>
+
+    <footer>
+        <p>Bizi sosyal medyada takip edin:</p>
+        <a href="#">Instagram</a> |
+        <a href="#">WhatsApp</a> |
+        <a href="#">E-posta</a>
+        <p>&copy; 2025 Sefine Çanta</p>
+    </footer>
+</body>
+</html>
+
+
+Web sitenin adı artık Sefine Çanta olarak güncellendi. Tüm başlıklar, footer ve sayfa başlığı buna uygun hale getirildi.
+
